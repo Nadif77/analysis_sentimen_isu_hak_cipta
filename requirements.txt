@@ -1,0 +1,12 @@
+streamlit==1.39.0
+pandas==2.2.3
+matplotlib==3.9.2
+wordcloud==1.9.4
+nltk==3.9.1
+torch==2.7.0
+transformers==4.45.2
+tqdm==4.66.5
+Sastrawi==1.0.1
+scikit-learn==1.5.2
+python-dotenv==1.0.1
+google-api-python-client==2.149.0
